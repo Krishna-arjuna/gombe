@@ -1161,7 +1161,7 @@ app.get('/collections/:slug', async (req, res) => {
         "'": '&#39;'
       })[char]);
 
-    const canonicalUrl = `https://commitmint.in/collections/${collectionPage.slug}`;
+    const canonicalUrl = `https://lacquernest.com/collections/${collectionPage.slug}`;
     const collectionLinks = collectionPages.map((page) =>
       `<li><a href="/collections/${page.slug}">${escapeHtml(page.heading)}</a></li>`
     ).join('');
@@ -1221,7 +1221,7 @@ app.get('/collections/:slug', async (req, res) => {
       isPartOf: {
         '@type': 'WebSite',
         name: 'Lacquer Nest',
-        url: 'https://commitmint.in/'
+        url: 'https://lacquernest.com/'
       },
       mainEntity: {
         '@type': 'ItemList',
@@ -1229,7 +1229,7 @@ app.get('/collections/:slug', async (req, res) => {
         itemListElement: products.map((product, index) => ({
           '@type': 'ListItem',
           position: index + 1,
-          url: `https://commitmint.in/products/${encodeURIComponent(product.slug)}`,
+          url: `https://lacquernest.com/products/${encodeURIComponent(product.slug)}`,
           name: product.name
         }))
       }
@@ -1292,13 +1292,13 @@ app.get('/products/:slug', async (req, res) => {
       || `${product.name} by Lacquer Nest: a handcrafted ${product.variant || 'wooden piece'} from Channapatna, India. Explore traditional wooden toys and thoughtful gifts.`;
 
     const canonicalUrl =
-      `https://commitmint.in/products/${encodeURIComponent(product.slug)}`;
+      `https://lacquernest.com/products/${encodeURIComponent(product.slug)}`;
 
     // Support both MongoDB GridFS images and HTTPS image URLs
     const imagePath = product.imageUrl || product.images?.[0] || '';
 
     const imageUrl = imagePath.startsWith('/')
-      ? `https://commitmint.in${imagePath}`
+      ? `https://lacquernest.com${imagePath}`
       : imagePath;
 
     const formattedPrice = new Intl.NumberFormat('en-IN', {
@@ -1357,7 +1357,7 @@ const productVisual = imageUrl
         seller: {
           '@type': 'Organization',
           name: 'Lacquer Nest',
-          url: 'https://commitmint.in/'
+          url: 'https://lacquernest.com/'
         }
       }
     };
@@ -1473,13 +1473,13 @@ app.get('/sitemap.xml', async (_req, res) => {
       : catalog;
 
     const urls = [
-        { loc: 'https://commitmint.in/' },
-        { loc: 'https://commitmint.in/shipping-policy' },
+        { loc: 'https://lacquernest.com/' },
+        { loc: 'https://lacquernest.com/shipping-policy' },
         ...collectionPages.map((page) => ({
-          loc: `https://commitmint.in/collections/${page.slug}`
+          loc: `https://lacquernest.com/collections/${page.slug}`
         })),
         ...products.map((product) => ({
-          loc: `https://commitmint.in/products/${encodeURIComponent(product.slug)}`,
+          loc: `https://lacquernest.com/products/${encodeURIComponent(product.slug)}`,
           lastmod: product.updatedAt
             ? new Date(product.updatedAt).toISOString().split('T')[0]
             : undefined
