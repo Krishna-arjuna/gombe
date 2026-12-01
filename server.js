@@ -41,8 +41,8 @@ const collectionPages = [
   {
     slug: 'children-toys',
     collection: 'Children toys',
-    title: 'Channapatna Wooden Toys for Children | Gombe',
-    description: 'Explore handcrafted Channapatna wooden toys for children by Gombe. Discover colourful, hand-turned toys and playful gifts made in India.',
+    title: 'Channapatna Wooden Toys for Children | Lacquer Nest',
+    description: 'Explore handcrafted Channapatna wooden toys for children by Lacquer Nest. Discover colourful, hand-turned toys and playful gifts made in India.',
     heading: 'Channapatna wooden toys for children',
     intro: 'Discover handcrafted wooden toys shaped by the traditional turning craft of Channapatna, India. Explore playful characters and keepsakes made by artisans, with product details to help you choose a piece for your family.',
     guidance: 'Check the recommended age and product-specific details on each item before ordering. Young children should always be supervised during play.'
@@ -50,17 +50,17 @@ const collectionPages = [
   {
     slug: 'educational-toys',
     collection: 'Education toys',
-    title: 'Wooden Educational Toys | Gombe',
-    description: 'Browse Gombe’s handcrafted wooden educational toys from Channapatna, India. Find playful wooden pieces for curious minds and thoughtful gifting.',
+    title: 'Wooden Educational Toys | Lacquer Nest',
+    description: 'Browse Lacquer Nest’s handcrafted wooden educational toys from Channapatna, India. Find playful wooden pieces for curious minds and thoughtful gifting.',
     heading: 'Wooden educational toys',
-    intro: 'Make room for curiosity with handcrafted wooden toys from Gombe. This collection brings together pieces selected for playful discovery, thoughtful design and the enduring craft of Channapatna artisans.',
+    intro: 'Make room for curiosity with handcrafted wooden toys from Lacquer Nest. This collection brings together pieces selected for playful discovery, thoughtful design and the enduring craft of Channapatna artisans.',
     guidance: 'Read each product’s age guidance and description to understand its intended use before choosing.'
   },
   {
     slug: 'wooden-home-decor',
     collection: 'Home decor and lifestyle',
-    title: 'Handcrafted Wooden Home Decor | Gombe',
-    description: 'Shop handcrafted wooden home decor by Gombe. Discover Channapatna turned vases, candle holders and useful wooden accents made by Indian artisans.',
+    title: 'Handcrafted Wooden Home Decor | Lacquer Nest',
+    description: 'Shop handcrafted wooden home decor by Lacquer Nest. Discover Channapatna turned vases, candle holders and useful wooden accents made by Indian artisans.',
     heading: 'Handcrafted wooden home decor',
     intro: 'Bring the warmth of turned wood and Channapatna craftsmanship into your home. Explore handcrafted decor and lifestyle pieces designed to add colour, character and an artisan-made touch to everyday spaces.',
     guidance: 'Product descriptions include care advice and details for each piece. Follow those instructions to help care for your wooden decor.'
@@ -68,35 +68,35 @@ const collectionPages = [
   {
     slug: 'infant-toddler-toys',
     collection: 'Infant and toddler',
-    title: 'Wooden Toys for Infants and Toddlers | Gombe',
-    description: 'Explore Gombe’s infant and toddler collection of handcrafted wooden toys from Channapatna. Review age guidance and product details before choosing.',
+    title: 'Wooden Toys for Infants and Toddlers | Lacquer Nest',
+    description: 'Explore Lacquer Nest’s infant and toddler collection of handcrafted wooden toys from Channapatna. Review age guidance and product details before choosing.',
     heading: 'Wooden toys for infants and toddlers',
-    intro: 'Explore wooden play pieces selected for Gombe’s infant and toddler collection, handcrafted in the Channapatna tradition. Product pages provide age guidance and available details to support a considered choice.',
+    intro: 'Explore wooden play pieces selected for Lacquer Nest’s infant and toddler collection, handcrafted in the Channapatna tradition. Product pages provide age guidance and available details to support a considered choice.',
     guidance: 'Always follow the age guidance and safety information shown for each product, and supervise young children during play.'
   },
   {
     slug: 'handcrafted-gifts',
     collection: 'Our gift choice',
-    title: 'Handcrafted Wooden Gifts from India | Gombe',
-    description: 'Find handcrafted wooden gifts by Gombe, made in Channapatna, India. Browse colourful artisan-made keepsakes for birthdays and thoughtful moments.',
+    title: 'Handcrafted Wooden Gifts from India | Lacquer Nest',
+    description: 'Find handcrafted wooden gifts by Lacquer Nest, made in Channapatna, India. Browse colourful artisan-made keepsakes for birthdays and thoughtful moments.',
     heading: 'Handcrafted wooden gifts',
-    intro: 'Find a thoughtful gift with a story behind it. Gombe brings together handcrafted wooden pieces made in Channapatna, India, for birthdays, celebrations and everyday gestures.',
+    intro: 'Find a thoughtful gift with a story behind it. Lacquer Nest brings together handcrafted wooden pieces made in Channapatna, India, for birthdays, celebrations and everyday gestures.',
     guidance: 'Check each product page for current availability, price and product-specific details. Gift wrapping and a personal note can be selected at checkout where available.'
   },
   {
     slug: 'genz-collection',
     collection: 'The GenZ',
-    title: 'The GenZ Collection | Contemporary Channapatna Craft | Gombe',
-    description: 'Explore Gombe’s GenZ collection: contemporary wooden designs with roots in Channapatna craft, handcrafted by Indian artisans.',
+    title: 'The GenZ Collection | Contemporary Channapatna Craft | Lacquer Nest',
+    description: 'Explore Lacquer Nest’s GenZ collection: contemporary wooden designs with roots in Channapatna craft, handcrafted by Indian artisans.',
     heading: 'The GenZ collection',
-    intro: 'Meet contemporary designs shaped by the craft traditions of Channapatna. Gombe’s GenZ collection brings together expressive wooden pieces that connect artisan skill with a modern point of view.',
+    intro: 'Meet contemporary designs shaped by the craft traditions of Channapatna. Lacquer Nest’s GenZ collection brings together expressive wooden pieces that connect artisan skill with a modern point of view.',
     guidance: 'See each product page for its description, materials, dimensions and care instructions.'
   },
   {
     slug: 'indian-handicrafts',
     collection: 'Handicrafts',
-    title: 'Handcrafted Indian Wooden Handicrafts | Gombe',
-    description: 'Shop handcrafted Indian wooden handicrafts by Gombe. Discover artisan-made pieces from Channapatna, made with traditional turning and finishing.',
+    title: 'Handcrafted Indian Wooden Handicrafts | Lacquer Nest',
+    description: 'Shop handcrafted Indian wooden handicrafts by Lacquer Nest. Discover artisan-made pieces from Channapatna, made with traditional turning and finishing.',
     heading: 'Handcrafted Indian handicrafts',
     intro: 'Explore Indian handicrafts made by artisans in Channapatna. This collection celebrates hand-turned wood, careful finishing and the living craft traditions behind objects made for modern homes and gifting.',
     guidance: 'Product descriptions provide the available details about materials, dimensions and care for each handcrafted piece.'
@@ -735,7 +735,7 @@ app.get('/api/reviews/recent', async (_req, res) => {
         customerName: review.customerName.trim().split(/\s+/)[0],
         rating: review.rating,
         body: review.body,
-        productName: productNames.get(review.productSlug) || 'Gombe piece',
+        productName: productNames.get(review.productSlug) || 'Lacquer Nest piece',
         productSlug: review.productSlug,
         createdAt: review.createdAt
       }))
@@ -758,7 +758,7 @@ app.post('/api/products/:slug/reviews', requireSameOrigin, requireCustomer, asyn
       status: 'delivered',
       'items.slug': req.params.slug
     }).sort({ createdAt: -1 });
-    if (!order) return res.status(403).json({ error: 'Reviews are available to signed-in customers after a Gombe order is marked delivered.' });
+    if (!order) return res.status(403).json({ error: 'Reviews are available to signed-in customers after a Lacquer Nest order is marked delivered.' });
     const review = await ProductReview.create({
       customerId: req.customer._id,
       orderId: order._id,
@@ -1183,7 +1183,7 @@ app.get('/collections/:slug', async (req, res) => {
       const image = imageUrl
         ? `<img
           src="${escapeHtml(imageUrl)}"
-          alt="${escapeHtml(`${product.name} - ${collectionPage.heading} | Gombe`)}"
+          alt="${escapeHtml(`${product.name} - ${collectionPage.heading} | Lacquer Nest`)}"
           loading="lazy"
           decoding="async"
         >`
@@ -1210,7 +1210,7 @@ app.get('/collections/:slug', async (req, res) => {
 
     const productList = productCards
       ? `<section aria-label="${escapeHtml(collectionPage.heading)} products"><div class="collection-page-products">${productCards}</div></section>`
-      : `<p class="collection-empty">We’re currently curating this collection. In the meantime, <a href="/#collection">explore all handcrafted products</a> from Gombe.</p>`;
+      : `<p class="collection-empty">We’re currently curating this collection. In the meantime, <a href="/#collection">explore all handcrafted products</a> from Lacquer Nest.</p>`;
 
     const structuredData = {
       '@context': 'https://schema.org',
@@ -1220,7 +1220,7 @@ app.get('/collections/:slug', async (req, res) => {
       url: canonicalUrl,
       isPartOf: {
         '@type': 'WebSite',
-        name: 'Gombe',
+        name: 'Lacquer Nest',
         url: 'https://commitmint.in/'
       },
       mainEntity: {
@@ -1286,10 +1286,10 @@ app.get('/products/:slug', async (req, res) => {
         "'": '&#39;'
       })[char]);
 
-    const title = `${product.name} | Channapatna Wooden Craft | Gombe`;
+    const title = `${product.name} | Channapatna Wooden Craft | Lacquer Nest`;
 
     const description = product.description?.trim()
-      || `${product.name} by Gombe: a handcrafted ${product.variant || 'wooden piece'} from Channapatna, India. Explore traditional wooden toys and thoughtful gifts.`;
+      || `${product.name} by Lacquer Nest: a handcrafted ${product.variant || 'wooden piece'} from Channapatna, India. Explore traditional wooden toys and thoughtful gifts.`;
 
     const canonicalUrl =
       `https://commitmint.in/products/${encodeURIComponent(product.slug)}`;
@@ -1307,7 +1307,7 @@ app.get('/products/:slug', async (req, res) => {
       maximumFractionDigits: 0
     }).format(Number(product.price));
 
-    const imageAlt = `${product.name} - ${product.variant || product.productCollection || 'Handcrafted wooden product'} by Gombe`;
+    const imageAlt = `${product.name} - ${product.variant || product.productCollection || 'Handcrafted wooden product'} by Lacquer Nest`;
 
 const productVisual = imageUrl
   ? `<img
@@ -1341,7 +1341,7 @@ const productVisual = imageUrl
       sku: product.slug,
       brand: {
         '@type': 'Brand',
-        name: 'Gombe'
+        name: 'Lacquer Nest'
       },
       category: product.productCollection || 'Handcrafted wooden products',
       ...(imageUrl ? { image: [imageUrl] } : {}),
@@ -1356,7 +1356,7 @@ const productVisual = imageUrl
         itemCondition: 'https://schema.org/NewCondition',
         seller: {
           '@type': 'Organization',
-          name: 'Gombe',
+          name: 'Lacquer Nest',
           url: 'https://commitmint.in/'
         }
       }
@@ -1387,7 +1387,7 @@ const productVisual = imageUrl
       <meta property="og:title" content="${escapeHtml(title)}" />
       <meta property="og:description" content="${escapeHtml(description)}" />
       <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-      <meta property="og:site_name" content="Gombe" />
+      <meta property="og:site_name" content="Lacquer Nest" />
       ${imageUrl ? `<meta property="og:image" content="${escapeHtml(imageUrl)}" /><meta property="og:image:alt" content="${escapeHtml(product.name)}" />` : ''}
       <meta property="product:price:amount" content="${escapeHtml(product.price)}" />
       <meta property="product:price:currency" content="INR" />
@@ -1459,7 +1459,7 @@ const productVisual = imageUrl
 app.get('/health', (req, res) => {
   res.status(200).json({
     status: 'ok',
-    message: 'Gombe server is running'
+    message: 'Lacquer Nest server is running'
   });
 });
 
@@ -1536,7 +1536,7 @@ function startServer(candidatePort = Number(port)) {
   const server = app.listen(candidatePort, () => {
     const address = server.address();
     const listeningPort = typeof address === 'object' && address ? address.port : candidatePort;
-    console.log(`Gombe is running at http://localhost:${listeningPort}`);
+    console.log(`Lacquer Nest is running at http://localhost:${listeningPort}`);
   });
 
   server.on('error', (error) => {

@@ -8,7 +8,7 @@ function trackGa4(eventName, payload) {
 function ga4Items(items) {
   return (items || []).map((item) => ({
     item_id: item.slug || item.id || '',
-    item_name: item.name || 'Gombe product',
+    item_name: item.name || 'Lacquer Nest product',
     item_category: item.productCollection || item.collection || '',
     item_variant: item.variant || '',
     price: Number(item.price) || 0,
@@ -55,7 +55,7 @@ function trackPurchase(order) {
           <p class="checkout-note">Shipping fees are included in the total shown above. Delivery timing varies by destination; contact us if you need an estimate before ordering.</p>
           <p class="feature-form-message" id="checkoutMessage" role="alert" aria-live="polite"></p><button class="button button-dark checkout-submit" type="submit">Place order <span>→</span></button>
         </form>
-        <section id="checkoutComplete" class="checkout-complete" hidden><p class="eyebrow">ORDER RECEIVED</p><h3>Thank you for choosing Gombe.</h3><p id="checkoutConfirmation"></p><button class="button button-dark" type="button" data-open-tracking>Track this order <span>→</span></button></section>
+        <section id="checkoutComplete" class="checkout-complete" hidden><p class="eyebrow">ORDER RECEIVED</p><h3>Thank you for choosing Lacquer Nest.</h3><p id="checkoutConfirmation"></p><button class="button button-dark" type="button" data-open-tracking>Track this order <span>→</span></button></section>
       </div>
     </dialog>
     <dialog class="feature-dialog tracking-dialog" id="trackingDialog" aria-labelledby="trackingTitle">
@@ -113,7 +113,7 @@ function trackPurchase(order) {
   function restoreCollection(updateUrl = true) {
     document.body.classList.remove('product-page-mode');
     productPage.hidden = true;
-    document.title = 'Channapatna Wooden Toys & Handcrafted Gifts | Gombe';
+    document.title = 'Channapatna Wooden Toys & Handcrafted Gifts | Lacquer Nest';
     if (updateUrl && (window.location.pathname.startsWith('/products/') || new URLSearchParams(window.location.search).has('piece'))) {
       history.pushState({}, '', '/#collection');
     }
@@ -203,7 +203,7 @@ function trackPurchase(order) {
     await store.catalogReady;
     const product = store.findProduct(slug);
     if (!product) return;
-    document.title = `${product.name} | Channapatna Wooden Craft | Gombe`;
+    document.title = `${product.name} | Channapatna Wooden Craft | Lacquer Nest`;
     currentProductSlug = slug;
     trackGa4('view_item', {
   currency: 'INR',
@@ -270,7 +270,7 @@ function trackPurchase(order) {
         photo.classList.remove('image-unavailable');
         photo.src = gallery[galleryIndex];
         magnifiedPhoto.src = gallery[galleryIndex];
-        photo.alt = `${product.name} - ${product.variant || product.productCollection || 'Handcrafted product'} by Gombe, photo ${galleryIndex + 1}`;
+        photo.alt = `${product.name} - ${product.variant || product.productCollection || 'Handcrafted product'} by Lacquer Nest, photo ${galleryIndex + 1}`;
         magnifierPinned = false;
         setMagnifierVisible(false);
         galleryLayout.querySelectorAll('.product-gallery-thumb').forEach((thumbnail, index) => {
@@ -578,7 +578,7 @@ if (added) {
         order_id: data.razorpay.orderId,
         amount: data.razorpay.amount,
         currency: data.razorpay.currency,
-        name: 'Gombe',
+        name: 'Lacquer Nest',
         description: `Order ${data.order.trackingCode}`,
         prefill: { name: fields.get('name'), email: fields.get('email'), contact: fields.get('phone') },
         notes: { trackingCode: data.order.trackingCode },
@@ -705,7 +705,7 @@ if (added) {
     communityReviews.innerHTML = reviews.map((review, index) => {
       const initials = review.customerName.slice(0, 2).toUpperCase();
       const avatar = ['avatar-coral', 'avatar-blue', 'avatar-green', 'avatar-gold'][index % 4];
-      return `<article class="blogger-card"><div class="blogger-top"><span class="blogger-avatar ${avatar}">${escapeHtml(initials)}</span><div><strong>${escapeHtml(review.customerName)}</strong><small>Verified Gombe customer</small></div><span class="blogger-stars" aria-label="${review.rating} out of 5 stars">${'★'.repeat(review.rating)}${'☆'.repeat(5 - review.rating)}</span></div><blockquote>${escapeHtml(review.body)}</blockquote><button class="community-review-link" type="button" data-review-product="${escapeHtml(review.productSlug)}">${escapeHtml(review.productName)} · Read piece <span>↗</span></button></article>`;
+      return `<article class="blogger-card"><div class="blogger-top"><span class="blogger-avatar ${avatar}">${escapeHtml(initials)}</span><div><strong>${escapeHtml(review.customerName)}</strong><small>Verified Lacquer Nest customer</small></div><span class="blogger-stars" aria-label="${review.rating} out of 5 stars">${'★'.repeat(review.rating)}${'☆'.repeat(5 - review.rating)}</span></div><blockquote>${escapeHtml(review.body)}</blockquote><button class="community-review-link" type="button" data-review-product="${escapeHtml(review.productSlug)}">${escapeHtml(review.productName)} · Read piece <span>↗</span></button></article>`;
     }).join('');
   }).catch(() => {
     communityReviews.innerHTML = '<p class="community-review-empty">Verified reviews will appear here once the customer database is connected.</p>';

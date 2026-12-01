@@ -182,9 +182,9 @@ function productCard(product) {
 
 function productThumbnail(product) {
   const imageUrl = safeProductImageUrl(product.imageUrl) || safeProductImageUrl(product.images?.[0]);
-  const illustration = art[product.imageClass] || `<span class="drawer-photo-fallback">GOMBE</span>`;
+  const illustration = art[product.imageClass] || `<span class="drawer-photo-fallback">LACQUER NEST</span>`;
   const image = imageUrl
-    ? `<img class="drawer-product-photo" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(`${product.name} - handcrafted Channapatna wooden toy by Gombe`)}" loading="eager">`
+    ? `<img class="drawer-product-photo" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(`${product.name} - handcrafted Channapatna wooden toy by Lacquer Nest`)}" loading="eager">`
     : '';
   return `<div class="drawer-item-art ${escapeHtml(product.imageClass || '')}">${illustration}${image}</div>`;
 }
@@ -650,7 +650,7 @@ document.querySelector('#authForm').addEventListener('submit', async (event) => 
     authModal.close();
     pendingAction?.();
     persistAccountState();
-    showToast(isSignup ? 'Your Gombe account is ready.' : `Welcome back, ${customer.name}.`);
+    showToast(isSignup ? 'Your Lacquer Nest account is ready.' : `Welcome back, ${customer.name}.`);
   } catch (error) {
     document.querySelector('#authMessage').textContent = error.message;
   } finally {
